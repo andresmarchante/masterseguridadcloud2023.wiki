@@ -28,18 +28,18 @@
 
 ## Slides de la asignatura
 
-- Seminario sobre tecnología Cloud. 26/5/22. https://213.236.4.181:16444/index.php/s/wensNH1hxutiUlN
-- Clase 1. Teoría. 27/05/22.
+- Seminario sobre tecnología Cloud. 25/5/23. https://213.236.4.181:16444/index.php/s/wensNH1hxutiUlN
+- Clase 1. Teoría. 26/05/22.
   - Bloque 0. Intro. https://213.236.4.181:16444/index.php/s/FjxyWZSCh7A9TXY
   - Bloque 1. Fundamentos Tecnología Cloud.https://213.236.4.181:16444/index.php/s/MH24ux0vAgkIZ6c
   - Bloque 2. Relación tecnología-negocio.https://213.236.4.181:16444/index.php/s/RONrZQ0J6o7OhOg
-- Clase 2. Teoría. 28/05/22.
+- Clase 2. Teoría. 27/05/23.
   - Bloque 3. Prestadores de servicio Cloud Computing. https://213.236.4.181:16444/index.php/s/tGHHSO2s2GQTDOd
   - Bloque 4. Usuarios de servicios Cloud Computing. https://213.236.4.181:16444/index.php/s/4mKn5Ypa42PbYXR
-- Práctica 1. 3/6/22. Implantando Cloud Segura. https://213.236.4.181:16444/index.php/s/CLIrtKpyQmpb9TA
+- Práctica 1. 2/6/23. Implantando Cloud Segura. https://213.236.4.181:16444/index.php/s/CLIrtKpyQmpb9TA
   - Versión Word de la práctica 1. https://213.236.4.181:16444/index.php/s/ojrCG85E0JqpSZk
   - Guion práctica 1. https://213.236.4.181:16444/index.php/s/ol8PLYa5pvCMhdh
-- Práctica 2. 4/6/22. Usuario de servicios de Cloud. https://213.236.4.181:16444/index.php/s/ol8PLYa5pvCMhdh
+- Práctica 2. 3/6/23. Usuario de servicios de Cloud. https://213.236.4.181:16444/index.php/s/ol8PLYa5pvCMhdh
   - Versión Word de la práctica 2. https://213.236.4.181:16444/index.php/s/2Npa6icUWPc5W1o
   - Guion práctica 2. https://213.236.4.181:16444/index.php/s/8v4MkRopUlxvWOV
 ## Enlaces interesantes para el futuro
@@ -51,4 +51,4 @@
 # algunas credenciales importantes para las prácticas:
 
  - credenciales del usuario del desktop de salto (la puede pedir al abrir el navegador Chrome): lab-client
- - pin de conexión al escritorio de salto: 062022
+ - pin de conexión al escritorio de salto: 062023
