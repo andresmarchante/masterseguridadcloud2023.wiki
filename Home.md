@@ -28,20 +28,20 @@
 
 ## Slides de la asignatura
 
-- Seminario sobre tecnología Cloud. 25/5/23. https://213.236.4.181:16444/index.php/s/wensNH1hxutiUlN
+- Seminario sobre tecnología Cloud. 25/5/23. https://213.236.4.181:16444/index.php/s/CVNM0CyoUWWnMVO
 - Clase 1. Teoría. 26/05/22.
-  - Bloque 0. Intro. https://213.236.4.181:16444/index.php/s/FjxyWZSCh7A9TXY
-  - Bloque 1. Fundamentos Tecnología Cloud.https://213.236.4.181:16444/index.php/s/MH24ux0vAgkIZ6c
-  - Bloque 2. Relación tecnología-negocio.https://213.236.4.181:16444/index.php/s/RONrZQ0J6o7OhOg
+  - Bloque 0. Intro. https://213.236.4.181:16444/index.php/s/qtSYi2YBnbpHcfH
+  - Bloque 1. Fundamentos Tecnología Cloud.https://213.236.4.181:16444/index.php/s/I2Swgy6bRjREniy
+  - Bloque 2. Relación tecnología-negocio.https://213.236.4.181:16444/index.php/s/0Z6oDohVz50l3cK
 - Clase 2. Teoría. 27/05/23.
-  - Bloque 3. Prestadores de servicio Cloud Computing. https://213.236.4.181:16444/index.php/s/tGHHSO2s2GQTDOd
-  - Bloque 4. Usuarios de servicios Cloud Computing. https://213.236.4.181:16444/index.php/s/4mKn5Ypa42PbYXR
-- Práctica 1. 2/6/23. Implantando Cloud Segura. https://213.236.4.181:16444/index.php/s/CLIrtKpyQmpb9TA
-  - Versión Word de la práctica 1. https://213.236.4.181:16444/index.php/s/ojrCG85E0JqpSZk
-  - Guion práctica 1. https://213.236.4.181:16444/index.php/s/ol8PLYa5pvCMhdh
-- Práctica 2. 3/6/23. Usuario de servicios de Cloud. https://213.236.4.181:16444/index.php/s/ol8PLYa5pvCMhdh
-  - Versión Word de la práctica 2. https://213.236.4.181:16444/index.php/s/2Npa6icUWPc5W1o
-  - Guion práctica 2. https://213.236.4.181:16444/index.php/s/8v4MkRopUlxvWOV
+  - Bloque 3. Prestadores de servicio Cloud Computing. https://213.236.4.181:16444/index.php/s/oago78ctOpL3pUV
+  - Bloque 4. Usuarios de servicios Cloud Computing. https://213.236.4.181:16444/index.php/s/PacAz7hdtfKMQ08
+- Práctica 1. 2/6/23. Implantando Cloud Segura. 
+  - Versión Word de la práctica 1. https://213.236.4.181:16444/index.php/s/PYYAeDRS1HlPBAP
+  - Guion práctica 1. https://213.236.4.181:16444/index.php/s/HlXeT1ja5x7XPNP
+- Práctica 2. 3/6/23. Usuario de servicios de Cloud. 
+  - Versión Word de la práctica 2. https://213.236.4.181:16444/index.php/s/jrfscKet9QAVlsP
+  - Guion práctica 2. https://213.236.4.181:16444/index.php/s/OZFS4Kr5IfphwKy
 ## Enlaces interesantes para el futuro
 
 - Guía de seguridad en Cloud de la CSA. https://213.236.4.181:16444/index.php/s/2GC4ci3hf8je2nq
